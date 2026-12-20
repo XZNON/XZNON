@@ -59,11 +59,11 @@ For games, I use **TypeScript and Three.js** in the browser and **C# and Unity**
 <!--START_SECTION:waka-->
 
 ```txt
-Text         2 hrs 43 mins         █████████▒░░░░░░░░░░░░░░░   37.51 %
-Other        2 hrs 34 mins         █████████░░░░░░░░░░░░░░░░   35.59 %
-PowerShell   39 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.09 %
-Markdown     31 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.32 %
-TypeScript   15 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 %
+TypeScript   5 hrs 34 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.79 %
+Text         5 hrs 16 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.57 %
+Markdown     5 hrs 2 mins          █████░░░░░░░░░░░░░░░░░░░░   20.63 %
+Other        4 hrs 4 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.69 %
+JavaScript   2 hrs 40 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.97 %
 ```
 
 <!--END_SECTION:waka-->
